@@ -1,1 +1,1 @@
-daftar_hadir
+daftar_hadir_wali santri
